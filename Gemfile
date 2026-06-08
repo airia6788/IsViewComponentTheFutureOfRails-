@@ -69,6 +69,6 @@ end
 
 gem "tailwindcss-rails", "~> 4.4"
 
-gem "view_component", "~> 4.8"
+gem "view_component", "~> 4.12"
 
 gem "component", "~> 0.0.1"
